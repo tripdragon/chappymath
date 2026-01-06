@@ -380,6 +380,637 @@ $$x = \sum {-b \pm \sqrt{b^2-4ac} \over 2a}.$$</p>
 
 
 
+  <!-- AIIAIAIAIAIA generated 
+    what better teacher for MATH!!!!
+    What could go right....
+    -->
+
+<hr />
+
+<h2> AI Generated: </h2>
+<h3>Need to proof read and approve, but for now a quick glance looks good. 
+  <br />What better teacher for MATH!!!!
+    What could go right</h3>
+
+<article data-nav="square-root">
+  <section>
+    <h2>√a Square Root</h2>
+    <p><tag-code>√ _r _R</tag-code></p>
+    <p>variants ∛ ∜</p>
+    <p>
+      Represents the number which, when multiplied by itself, produces the original value.
+      Square roots are only defined for non-negative real numbers unless complex numbers are used.
+    </p>
+
+    <p>$$ \sqrt{a} $$</p>
+    <inline-code>latex: \sqrt{a}</inline-code>
+
+    <pre>
+      var x = Math.sqrt(16);
+      console.log(x); // 4
+    </pre>
+  </section>
+</article>
+
+
+<article data-nav="exponent">
+  <section>
+    <h2>aⁿ Exponent (Power)</h2>
+    <p><tag-code>^ _p _e</tag-code></p>
+    <p>variants a² a³ aⁿ</p>
+    <p>
+      Raises a base value to a power, meaning the base is multiplied by itself
+      the specified number of times. Exponents describe growth, decay, and scaling.
+    </p>
+
+    <p>$$ a^n $$</p>
+    <inline-code>latex: a^n</inline-code>
+
+    <pre>
+      var y = Math.pow(2, 3);
+      console.log(y); // 8
+    </pre>
+  </section>
+</article>
+
+
+<article data-nav="summation">
+  <section>
+    <h2>∑ Summation</h2>
+    <p><tag-code>∑ _S _s</tag-code></p>
+    <p>variants Σ</p>
+    <p>
+      Represents the addition of a sequence of values.
+      Commonly used to express repeated addition in a compact mathematical form.
+      Often paired with limits to define a range.
+    </p>
+
+    <p>$$ \sum_{i=1}^{n} a_i $$</p>
+    <inline-code>latex: \sum_{i=1}^{n} a_i</inline-code>
+
+    <pre>
+      var sum = 0;
+      for (let i = 1; i <= 5; i++) {
+        sum += i;
+      }
+      console.log(sum); // 15
+    </pre>
+  </section>
+</article>
+
+
+
+<hr />
+<hr />
+<hr />
+
+
+<article data-nav="absolute-value">
+  <section>
+    <h2>|a| Absolute Value</h2>
+    <p><tag-code>_| _I _i</tag-code></p>
+    <p>varients ∑ σ ς</p>
+    <p>
+      Force a negative number into a positive value (its magnitude). Absolute value removes the sign.
+      In other words, signed <em>-a</em> becomes <em>a</em>, while <em>a</em> stays <em>a</em>.
+      The result is never negative.
+    </p>
+
+    <p>$$ \left |a \right | $$</p>
+    <inline-code>latex: \left |a \right |</inline-code>
+
+    <pre>
+      var a = -2;
+      var b = 2;
+      var c = 0;
+
+      console.log("|a| where a = -2:", Math.abs(a)); // 2
+      console.log("|b| where b =  2:", Math.abs(b)); // 2
+      console.log("|c| where c =  0:", Math.abs(c)); // 0
+
+      // Often used for "distance" on the number line:
+      console.log("Distance between -5 and 3:", Math.abs(-5 - 3)); // 8
+    </pre>
+  </section>
+</article>
+
+<article data-nav="square-root">
+  <section>
+    <h2>√a Square Root</h2>
+    <p><tag-code>√ _r _R</tag-code></p>
+    <p>variants ∛ ∜</p>
+    <p>
+      Represents the number which, when multiplied by itself, produces the original value.
+      For real numbers, square roots are defined for values ≥ 0. The principal square root is the
+      non-negative one (so √16 is 4, not -4).
+    </p>
+
+    <p>$$ \sqrt{a} $$</p>
+    <inline-code>latex: \sqrt{a}</inline-code>
+
+    <pre>
+      var a = 16;
+      var b = 2;
+      var c = 0;
+
+      console.log("√16 =", Math.sqrt(a)); // 4
+      console.log("√2  ≈", Math.sqrt(b));  // 1.4142135623730951
+      console.log("√0  =", Math.sqrt(c));  // 0
+
+      // Negative values produce NaN in JavaScript (real-number math):
+      console.log("√(-9) =", Math.sqrt(-9)); // NaN
+      console.log("Is √(-9) a number?", Number.isNaN(Math.sqrt(-9))); // true
+    </pre>
+  </section>
+</article>
+
+<article data-nav="exponent">
+  <section>
+    <h2>aⁿ Exponent (Power)</h2>
+    <p><tag-code>^ _p _e</tag-code></p>
+    <p>variants a² a³ aⁿ</p>
+    <p>
+      Raises a base value to a power. This means multiplying the base by itself <em>n</em> times.
+      For example, 2³ = 2 × 2 × 2. Powers are used for repeated multiplication, scaling,
+      exponential growth/decay, and polynomial expressions.
+    </p>
+
+    <p>$$ a^n $$</p>
+    <inline-code>latex: a^n</inline-code>
+
+    <pre>
+      var base = 2;
+
+      console.log("2^3 =", Math.pow(base, 3)); // 8
+      console.log("2^4 =", Math.pow(base, 4)); // 16
+
+      // Negative exponents create fractions:
+      console.log("2^-2 =", Math.pow(base, -2)); // 0.25
+
+      // Any number (except 0) to the 0 power is 1:
+      console.log("5^0 =", Math.pow(5, 0)); // 1
+
+      // Alternative operator in modern JS:
+      console.log("3**2 =", 3 ** 2); // 9
+    </pre>
+  </section>
+</article>
+
+<article data-nav="summation">
+  <section>
+    <h2>∑ Summation</h2>
+    <p><tag-code>∑ _S _s</tag-code></p>
+    <p>variants Σ</p>
+    <p>
+      Represents adding a sequence of values together. The limits tell you where to start and stop.
+      For example, ∑ from i=1 to 5 of i means: 1 + 2 + 3 + 4 + 5.
+      Summation is a compact way to write repeated addition.
+    </p>
+
+    <p>$$ \sum_{i=1}^{n} a_i $$</p>
+    <inline-code>latex: \sum_{i=1}^{n} a_i</inline-code>
+
+    <pre>
+      // Example 1: Sum 1 through 5
+      var sum1 = 0;
+      for (let i = 1; i <= 5; i++) {
+        sum1 += i;
+      }
+      console.log("Sum of i from 1 to 5 =", sum1); // 15
+
+      // Example 2: Sum a list of values (a_i)
+      var a = [2, 4, 6, 8]; // think of these as a_1, a_2, a_3, a_4
+      var sum2 = 0;
+      for (let i = 0; i < a.length; i++) {
+        sum2 += a[i];
+        console.log("Adding a[" + i + "] =", a[i], "running total =", sum2);
+      }
+      console.log("Final sum of [2,4,6,8] =", sum2); // 20
+
+      // Example 3: Average using a summation
+      var avg = sum2 / a.length;
+      console.log("Average =", avg); // 5
+    </pre>
+  </section>
+</article>
+
+
+<hr />
+<hr />
+<hr />
+<hr />
+<hr />
+<hr />
+
+<article data-nav="greater-than">
+  <section>
+    <h2>a &gt; b Greater Than</h2>
+    <p><tag-code>&gt;</tag-code></p>
+    <p>variants ≥</p>
+    <p>
+      Indicates that the value on the left is larger than the value on the right.
+      Used for comparisons, conditions, and logical decisions.
+    </p>
+
+    <p>$$ a > b $$</p>
+    <inline-code>latex: a > b</inline-code>
+
+    <pre>
+      console.log(5 > 3);   // true
+      console.log(3 > 5);   // false
+      console.log(5 > 5);   // false
+    </pre>
+  </section>
+</article>
+
+<article data-nav="less-than">
+  <section>
+    <h2>a &lt; b Less Than</h2>
+    <p><tag-code>&lt;</tag-code></p>
+    <p>variants ≤</p>
+    <p>
+      Indicates that the value on the left is smaller than the value on the right.
+      Often paired with greater-than for range checks.
+    </p>
+
+    <p>$$ a < b $$</p>
+    <inline-code>latex: a < b</inline-code>
+
+    <pre>
+      console.log(2 < 4);   // true
+      console.log(4 < 2);   // false
+      console.log(4 < 4);   // false
+    </pre>
+  </section>
+</article>
+
+<article data-nav="equals">
+  <section>
+    <h2>= Equals</h2>
+    <p><tag-code>= == ===</tag-code></p>
+    <p>variants ≡ ≈</p>
+    <p>
+      Represents equality. In mathematics it means two values are exactly the same.
+      In programming, different equality operators compare values in different ways.
+    </p>
+
+    <p>$$ a = b $$</p>
+    <inline-code>latex: a = b</inline-code>
+
+    <pre>
+      console.log(5 == "5");   // true (loose equality)
+      console.log(5 === "5");  // false (strict equality)
+      console.log(5 === 5);    // true
+    </pre>
+  </section>
+</article>
+
+<article data-nav="not-equal">
+  <section>
+    <h2>≠ Not Equal</h2>
+    <p><tag-code>!= !==</tag-code></p>
+    <p>variants ≠</p>
+    <p>
+      Indicates that two values are not the same.
+      Commonly used to exclude conditions or detect changes.
+    </p>
+
+    <p>$$ a \neq b $$</p>
+    <inline-code>latex: a \neq b</inline-code>
+
+    <pre>
+      console.log(3 != 4);    // true
+      console.log(3 !== 3);   // false
+      console.log("3" !== 3); // true
+    </pre>
+  </section>
+</article>
+
+<article data-nav="percentage">
+  <section>
+    <h2>% Percentage / Modulo</h2>
+    <p><tag-code>%</tag-code></p>
+    <p>variants ‰</p>
+    <p>
+      In math, represents a percentage. In programming, modulo returns the remainder
+      after division and is often used to detect even/odd values.
+    </p>
+
+    <p>$$ a \bmod b $$</p>
+    <inline-code>latex: a \bmod b</inline-code>
+
+    <pre>
+      console.log(10 % 3); // 1
+      console.log(8 % 2);  // 0 (even)
+      console.log(7 % 2);  // 1 (odd)
+    </pre>
+  </section>
+</article>
+
+<article data-nav="factorial">
+  <section>
+    <h2>n! Factorial</h2>
+    <p><tag-code>!</tag-code></p>
+    <p>variants</p>
+    <p>
+      Multiplies all whole numbers from 1 to n.
+      Factorials grow very quickly and are used in probability and permutations.
+    </p>
+
+    <p>$$ n! $$</p>
+    <inline-code>latex: n!</inline-code>
+
+    <pre>
+      function factorial(n) {
+        let result = 1;
+        for (let i = 1; i <= n; i++) result *= i;
+        return result;
+      }
+
+      console.log("3! =", factorial(3)); // 6
+      console.log("5! =", factorial(5)); // 120
+    </pre>
+  </section>
+</article>
+
+<article data-nav="logarithm">
+  <section>
+    <h2>log(a) Logarithm</h2>
+    <p><tag-code>log ln</tag-code></p>
+    <p>variants log₁₀ ln</p>
+    <p>
+      Logarithms are the inverse of exponentiation.
+      They answer the question: “To what power must a base be raised?”
+    </p>
+
+    <p>$$ \log(a) $$</p>
+    <inline-code>latex: \log(a)</inline-code>
+
+    <pre>
+      console.log(Math.log10(100)); // 2
+      console.log(Math.log(1));     // 0
+      console.log(Math.log(Math.E)); // 1
+    </pre>
+  </section>
+</article>
+
+<article data-nav="pi">
+  <section>
+    <h2>π Pi</h2>
+    <p><tag-code>π</tag-code></p>
+    <p>variants</p>
+    <p>
+      A mathematical constant representing the ratio of a circle’s circumference
+      to its diameter. Approximately 3.14159.
+    </p>
+
+    <p>$$ \pi $$</p>
+    <inline-code>latex: \pi</inline-code>
+
+    <pre>
+      console.log(Math.PI);
+      console.log("Circumference of r=2:", 2 * Math.PI * 2);
+      console.log("Area of r=2:", Math.PI * 2 * 2);
+    </pre>
+  </section>
+</article>
+
+<article data-nav="infinity">
+  <section>
+    <h2>∞ Infinity</h2>
+    <p><tag-code>∞</tag-code></p>
+    <p>variants</p>
+    <p>
+      Represents an unbounded or endless quantity.
+      Often used in limits and comparisons.
+    </p>
+
+    <p>$$ \infty $$</p>
+    <inline-code>latex: \infty</inline-code>
+
+    <pre>
+      console.log(Infinity > 1000000); // true
+      console.log(1 / 0);              // Infinity
+      console.log(-1 / 0);             // -Infinity
+    </pre>
+  </section>
+</article>
+
+<article data-nav="set-membership">
+  <section>
+    <h2>∈ Set Membership</h2>
+    <p><tag-code>∈</tag-code></p>
+    <p>variants ∉</p>
+    <p>
+      Indicates that a value is an element of a set.
+      Common in set theory and logic.
+    </p>
+
+    <p>$$ a \in A $$</p>
+    <inline-code>latex: a \in A</inline-code>
+
+    <pre>
+      var A = [1, 2, 3, 4];
+
+      console.log(A.includes(3)); // true
+      console.log(A.includes(5)); // false
+    </pre>
+  </section>
+</article>
+
+<article data-nav="union">
+  <section>
+    <h2>∪ Union</h2>
+    <p><tag-code>∪</tag-code></p>
+    <p>variants</p>
+    <p>
+      Combines all unique elements from two sets.
+      Duplicates are removed.
+    </p>
+
+    <p>$$ A \cup B $$</p>
+    <inline-code>latex: A \cup B</inline-code>
+
+    <pre>
+      var A = [1, 2, 3];
+      var B = [3, 4, 5];
+
+      var union = [...new Set([...A, ...B])];
+      console.log(union); // [1,2,3,4,5]
+    </pre>
+  </section>
+</article>
+
+<article data-nav="intersection">
+  <section>
+    <h2>∩ Intersection</h2>
+    <p><tag-code>∩</tag-code></p>
+    <p>variants</p>
+    <p>
+      Elements that exist in both sets.
+    </p>
+
+    <p>$$ A \cap B $$</p>
+    <inline-code>latex: A \cap B</inline-code>
+
+    <pre>
+      var A = [1, 2, 3];
+      var B = [2, 3, 4];
+
+      var intersection = A.filter(x => B.includes(x));
+      console.log(intersection); // [2,3]
+    </pre>
+  </section>
+</article>
+
+<article data-nav="probability">
+  <section>
+    <h2>P(A) Probability</h2>
+    <p><tag-code>P()</tag-code></p>
+    <p>variants</p>
+    <p>
+      Measures the likelihood of an event occurring.
+      Values range from 0 (impossible) to 1 (certain).
+    </p>
+
+    <p>$$ P(A) $$</p>
+    <inline-code>latex: P(A)</inline-code>
+
+    <pre>
+      var outcomes = 6;
+      var favorable = 1;
+
+      console.log("Rolling a 1:", favorable / outcomes); // 0.1666...
+    </pre>
+  </section>
+</article>
+
+<article data-nav="mean">
+  <section>
+    <h2>x̄ Mean (Average)</h2>
+    <p><tag-code>x̄</tag-code></p>
+    <p>variants μ</p>
+    <p>
+      The sum of values divided by the number of values.
+    </p>
+
+    <p>$$ \bar{x} $$</p>
+    <inline-code>latex: \bar{x}</inline-code>
+
+    <pre>
+      var nums = [2, 4, 6, 8];
+      var sum = nums.reduce((a,b) => a + b, 0);
+
+      console.log("Mean =", sum / nums.length); // 5
+    </pre>
+  </section>
+</article>
+
+<article data-nav="range">
+  <section>
+    <h2>[a, b] Range</h2>
+    <p><tag-code>[ ] ( )</tag-code></p>
+    <p>variants (a,b]</p>
+    <p>
+      Represents all values between two bounds.
+      Brackets include endpoints, parentheses exclude them.
+    </p>
+
+    <p>$$ [a,b] $$</p>
+    <inline-code>latex: [a,b]</inline-code>
+
+    <pre>
+      function inRange(x, a, b) {
+        return x >= a && x <= b;
+      }
+
+      console.log(inRange(5, 1, 10)); // true
+      console.log(inRange(0, 1, 10)); // false
+    </pre>
+  </section>
+</article>
+
+<article data-nav="vector">
+  <section>
+    <h2>→v Vector</h2>
+    <p><tag-code>→</tag-code></p>
+    <p>variants</p>
+    <p>
+      A quantity with both magnitude and direction.
+      Common in physics and linear algebra.
+    </p>
+
+    <p>$$ \vec{v} $$</p>
+    <inline-code>latex: \vec{v}</inline-code>
+
+    <pre>
+      var v = { x: 3, y: 4 };
+
+      var magnitude = Math.sqrt(v.x**2 + v.y**2);
+      console.log("Magnitude =", magnitude); // 5
+    </pre>
+  </section>
+</article>
+
+<article data-nav="derivative">
+  <section>
+    <h2>dy/dx Derivative</h2>
+    <p><tag-code>d/dx</tag-code></p>
+    <p>variants ∂</p>
+    <p>
+      Measures the rate of change of a function.
+      Core concept in calculus.
+    </p>
+
+    <p>$$ \frac{dy}{dx} $$</p>
+    <inline-code>latex: \frac{dy}{dx}</inline-code>
+
+    <pre>
+      // f(x) = x^2
+      function f(x) { return x * x; }
+
+      // Approximate derivative
+      function derivative(x) {
+        let h = 0.0001;
+        return (f(x + h) - f(x)) / h;
+      }
+
+      console.log("f'(2) ≈", derivative(2)); // ~4
+    </pre>
+  </section>
+</article>
+
+<article data-nav="integral">
+  <section>
+    <h2>∫ Integral</h2>
+    <p><tag-code>∫</tag-code></p>
+    <p>variants</p>
+    <p>
+      Represents accumulation of quantities.
+      In geometry, it often represents area under a curve.
+    </p>
+
+    <p>$$ \int f(x)\,dx $$</p>
+    <inline-code>latex: \int f(x)\,dx</inline-code>
+
+    <pre>
+      // Approximate area under y = x^2 from 0 to 1
+      function integrate(fn, steps) {
+        let sum = 0;
+        let dx = 1 / steps;
+
+        for (let i = 0; i < steps; i++) {
+          let x = i * dx;
+          sum += fn(x) * dx;
+        }
+        return sum;
+      }
+
+      console.log("∫x^2 dx ≈", integrate(x => x*x, 10000));
+    </pre>
+  </section>
+</article>
+
 
 </div>
 <!-- #site -->
